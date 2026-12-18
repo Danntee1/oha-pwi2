@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="180" viewBox="0 0 180 180" fill="none">
+  <!-- Medical Kit 1 -->
+  <g opacity="0.14" transform="translate(18, 18) rotate(-8 26 22)">
+    <rect x="6" y="10" width="40" height="30" rx="6" fill="#D4B896" stroke="#9F754A" stroke-width="2"/>
+    <path d="M19 10V6C19 4.5 20.2 3.5 21.8 3.5H30.2C31.8 3.5 33 4.5 33 6V10" stroke="#9F754A" stroke-width="2" fill="none"/>
+    <path d="M26 17V33M18 25H34" stroke="#E07A5F" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <!-- Compass 1 -->
+  <g opacity="0.14" transform="translate(108, 22) rotate(12 24 24)">
+    <circle cx="24" cy="26" r="17" fill="#E6D2B5" stroke="#9F754A" stroke-width="2"/>
+    <circle cx="24" cy="26" r="12" fill="#FFF8E2" stroke="#9F754A" stroke-width="1.5"/>
+    <circle cx="24" cy="6" r="4" stroke="#9F754A" stroke-width="2" fill="none"/>
+    <polygon points="24,16 27,26 24,24 21,26" fill="#C9644A"/>
+    <polygon points="24,36 27,26 24,28 21,26" fill="#9F754A"/>
+  </g>
+  <!-- Compass 2 -->
+  <g opacity="0.12" transform="translate(20, 108) rotate(-14 24 24)">
+    <circle cx="24" cy="26" r="17" fill="#E6D2B5" stroke="#9F754A" stroke-width="2"/>
+    <circle cx="24" cy="26" r="12" fill="#FFF8E2" stroke="#9F754A" stroke-width="1.5"/>
+    <circle cx="24" cy="6" r="4" stroke="#9F754A" stroke-width="2" fill="none"/>
+    <polygon points="24,16 27,26 24,24 21,26" fill="#C9644A"/>
+    <polygon points="24,36 27,26 24,28 21,26" fill="#9F754A"/>
+  </g>
+  <!-- Medical Kit 2 -->
+  <g opacity="0.14" transform="translate(106, 106) rotate(7 26 22)">
+    <rect x="6" y="10" width="40" height="30" rx="6" fill="#D4B896" stroke="#9F754A" stroke-width="2"/>
+    <path d="M19 10V6C19 4.5 20.2 3.5 21.8 3.5H30.2C31.8 3.5 33 4.5 33 6V10" stroke="#9F754A" stroke-width="2" fill="none"/>
+    <path d="M26 17V33M18 25H34" stroke="#E07A5F" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>
